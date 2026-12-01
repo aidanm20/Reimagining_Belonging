@@ -6,7 +6,7 @@ An interactive, scroll driven web story about what "home" means for Gen Z when h
 
 **[View the live site](https://aidanm20.github.io/Reimagining-Belonging/)**
 
-*** Tools used: `Mapbox` `Javascript` `Node` `Express` `MongoDB`
+*** Tools used***: `Mapbox` `Javascript` `Node` `Express` `MongoDB`
 
 Made in collaboration with Yuchun Zhang, and the seven Gen Z participants who generously shared their time, stories, drawings, and reflections, making this project possible.
 
